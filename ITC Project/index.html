@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Caffirmity Coffee</title>
+
+  <!-- Google Font -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="websitestyle.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="brand">
+      <img
+        src="assets/logo/caffirmity-logo.png"
+        alt="Caffirmity Logo"
+        class="brand-logo"
+      >
+    </div>
+
+    <nav>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Affirming Every Sip</h2>
+      <p>Thoughtfully handcrafted beverages, made with care.</p>
+
+      <!-- RESTORED BUTTON -->
+      <button
+        type="button"
+        onclick="document.getElementById('menu').scrollIntoView({ behavior: 'smooth' })"
+      >
+        View Menu
+      </button>
+    </div>
+  </section>
+
+  <!-- MENU SECTION -->
+  <section id="menu" class="menu">
+    <h2>Our Drinks</h2>
+
+    <div class="divider">
+      <span>Coffee-Based Drinks</span>
+    </div>
+
+    <div class="menu-grid">
+      <div class="card" data-drink="caramel-macchiato">
+        <h3>Caramel Macchiato</h3>
+        <p>₱59</p>
+      </div>
+
+      <div class="card" data-drink="white-chocolate-mocha">
+        <h3>White Chocolate Mocha</h3>
+        <p>₱59</p>
+      </div>
+
+      <div class="card" data-drink="chocolate-coffee">
+        <h3>Chocolate Coffee</h3>
+        <p>₱59</p>
+      </div>
+
+      <div class="card" data-drink="americano">
+        <h3>Americano</h3>
+        <p>₱49</p>
+      </div>
+    </div>
+
+    <div class="divider">
+      <span>Non-Coffee Drinks</span>
+    </div>
+
+    <div class="menu-grid">
+      <div class="card" data-drink="matcha-latte">
+        <h3>Matcha Latte</h3>
+        <p>₱59</p>
+      </div>
+
+      <div class="card" data-drink="milo-dinosaur">
+        <h3>Milo Dinosaur</h3>
+        <p>₱59</p>
+      </div>
+
+      <div class="card" data-drink="white-chocolate-milk">
+        <h3>White Chocolate Milk</h3>
+        <p>₱59</p>
+      </div>
+
+      <div class="card" data-drink="chocolate-milk">
+        <h3>Chocolate Milk</h3>
+        <p>₱59</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About Caffirmity</h2>
+    <p>
+      Caffirmity started as a simple idea: great drinks shouldn't be expensive.
+      We serve comfort, consistency, and creativity — one cup at a time.
+    </p>
+  </section>
+
+  <!-- SOCIALS / FOOTER -->
+  <footer class="footer">
+    <h2>Connect With Us</h2>
+
+    <div class="social-links">
+      <a
+        href="https://www.facebook.com/profile.php?id=61573206235336"
+        target="_blank"
+        rel="noopener"
+      >
+        Facebook: <strong>Caffirmity</strong>
+      </a>
+
+      <a
+        href="https://www.instagram.com/caffirmity/"
+        target="_blank"
+        rel="noopener"
+      >
+        Instagram: <strong>@Caffirmity</strong>
+      </a>
+    </div>
+
+    <p class="footer-note">© 2025 Caffirmity. All rights reserved.</p>
+  </footer>
+
+  <!-- DRINK VIEWER MODAL -->
+  <div
+    id="drink-viewer"
+    class="drink-viewer hidden"
+    role="dialog"
+    aria-hidden="true"
+  >
+    <div class="viewer-content">
+
+      <button
+        id="close-viewer"
+        class="close-btn"
+        type="button"
+        aria-label="Close"
+      >
+        &times;
+      </button>
+
+      <!-- ROTATION AREA ONLY -->
+      <div class="drink-rotation-area">
+        <img
+          id="drink-image"
+          src=""
+          alt="Drink"
+          draggable="false"
+        >
+      </div>
+
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
